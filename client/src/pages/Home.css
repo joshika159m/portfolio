@@ -1,0 +1,121 @@
+.home-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #050505, #000);
+  color: white;
+}
+
+/* HERO */
+.hero {
+  padding: 100px 20px 60px;
+  text-align: center;
+  animation: fadeUp 0.9s ease;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero h1 span {
+  color: cyan;
+}
+
+.hero h2 {
+  font-size: 22px;
+  margin: 10px 0;
+  color: #aaa;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BUTTONS */
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.primary {
+  background: cyan;
+  color: black;
+}
+
+.secondary {
+  border: 1px solid cyan;
+  color: cyan;
+}
+
+.primary:hover {
+  background: #00cccc;
+}
+
+.secondary:hover {
+  background: cyan;
+  color: black;
+}
+
+/* SKILLS PREVIEW */
+.skills-preview {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 40px 20px;
+}
+
+.skills-preview div {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  color: cyan;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.skills-preview div:hover {
+  background: cyan;
+  color: black;
+}
+
+/* VALUE SECTION */
+.value {
+  padding: 40px 20px 80px;
+  text-align: center;
+}
+
+.value h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.value p {
+  max-width: 550px;
+  margin: auto;
+  font-size: 15px;
+  color: #ccc;
+}
